@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+    LGA News Data Feed
+    Ogunbode Local Government Area, Lagos State, Nigeria
+    Last Updated: 2026-08-03
+-->
+<news-feed>
+    <news-item>
+        <id>1</id>
+        <title>New Community Health Centre Opens in Ward 5</title>
+        <summary>The Chairman officially commissioned a new 20-bed community health centre in Ward 5, providing essential healthcare services to over 15,000 residents.</summary>
+        <content>The Ogunbode Local Government Chairman, Honourable Dr. Babatunde Adeyemi, today officially commissioned the new community health centre located in Ward 5. The facility, built at a cost of ₦45 million, features 20 beds, a maternity wing, and a pharmacy unit. Residents can now access primary healthcare services without travelling to the central hospital.</content>
+        <date>2026-08-01</date>
+        <author>Public Relations Unit</author>
+        <category>Health</category>
+        <image>images/healthcare.jpg</image>
+    </news-item>
+    <news-item>
+        <id>2</id>
+        <title>Back-to-School Programme Distributes 5,000 Learning Materials</title>
+        <summary>As part of the annual education initiative, the LGA distributed notebooks, textbooks, and writing materials to pupils across 45 primary schools.</summary>
+        <content>In preparation for the new academic session, the Education Department of Ogunbode LGA successfully distributed 5,000 sets of learning materials to pupils across all 45 primary schools within the local government area. The programme, funded through a partnership with the Lagos State Government, aims to improve educational standards and reduce the burden on parents.</content>
+        <date>2026-07-28</date>
+        <author>Education Department</author>
+        <category>Education</category>
+        <image>images/education.jpg</image>
+    </news-item>
+    <news-item>
+        <id>3</id>
+        <title>Drainage Clearance Exercise Completed Across All Wards</title>
+        <summary>The Environment Department successfully completed a comprehensive drainage clearance exercise to prevent flooding ahead of the rainy season.</summary>
+        <content>Following the directive of the Executive Chairman, the Environment and Sanitation Department completed a major drainage clearance exercise across all 12 wards of Ogunbode LGA. Over 200 workers were deployed, and 15 kilometers of drainage channels were cleared of debris. The exercise is expected to significantly reduce flooding incidents during the rainy season.</content>
+        <date>2026-07-25</date>
+        <author>Environment Department</author>
+        <category>Infrastructure</category>
+        <image>images/infrastructure.jpg</image>
+    </news-item>
+    <news-item>
+        <id>4</id>
+        <title>Youth Empowerment Scheme Reaches 500 Beneficiaries</title>
+        <summary>The vocational training programme has successfully trained and empowered 500 young people with skills in tailoring, ICT, and agriculture.</summary>
+        <content>The Ogunbode LGA Youth Empowerment Scheme has reached a major milestone with 500 young beneficiaries completing their vocational training in tailoring, information and communication technology, and agricultural practices. Each graduate received a starter pack worth ₦100,000 to help them establish their own businesses. The programme is a joint initiative between the LGA and the Federal Ministry of Youth and Sports Development.</content>
+        <date>2026-07-20</date>
+        <author>Social Development Unit</author>
+        <category>Youth</category>
+        <image>images/youth-empowerment.jpg</image>
+    </news-item>
+    <news-item>
+        <id>5</id>
+        <title>Monthly Council Meeting Reviews Budget Performance</title>
+        <summary>The council held its monthly meeting to review first-half budget performance and approve new projects for the second half of 2026.</summary>
+        <content>The Ogunbode LGA Council held its regular monthly meeting at the Council Secretariat, reviewing the first-half budget performance for 2026. Key achievements discussed include the completion of 8 rural road projects, the renovation of 12 public primary schools, and the launch of the community health insurance scheme. New projects approved include the construction of a modern market complex and a digital literacy centre.</content>
+        <date>2026-07-15</date>
+        <author>Council Secretary</author>
+        <category>Government</category>
+        <image>images/council-meeting.jpg</image>
+    </news-item>
+    <news-item>
+        <id>6</id>
+        <title>Immunization Campaign Covers 95% of Target Children</title>
+        <summary>A two-week immunization campaign successfully reached 12,000 children under 5 years across all health centres in the LGA.</summary>
+        <content>The Health Department of Ogunbode LGA reported a 95% coverage rate in its two-week immunization campaign targeting children under 5 years of age. The campaign, supported by the World Health Organization and the Lagos State Ministry of Health, provided vaccines against measles, polio, and other preventable diseases to over 12,000 children across all 15 health centres in the local government area.</content>
+        <date>2026-07-10</date>
+        <author>Health Department</author>
+        <category>Health</category>
+        <image>images/healthcare.jpg</image>
+    </news-item>
+    <news-item>
+        <id>7</id>
+        <title>Rural Road Rehabilitation Project Underway</title>
+        <summary>Five major rural roads are being rehabilitated with a combined budget of ₦120 million to improve access and reduce travel time.</summary>
+        <content>The Infrastructure Department has commenced the rehabilitation of five major rural roads connecting remote communities to the central town. The project, budgeted at ₦120 million, is expected to be completed within 6 months. The roads being worked on include the Ogunbode-Awori corridor, the Alaba-Agege stretch, and three other critical routes that serve approximately 30,000 residents.</content>
+        <date>2026-07-05</date>
+        <author>Infrastructure Department</author>
+        <category>Infrastructure</category>
+        <image>images/infrastructure.jpg</image>
+    </news-item>
+    <news-item>
+        <id>8</id>
+        <title>Women Empowerment Workshop Held at Council Hall</title>
+        <summary>Over 300 women participated in a financial literacy and entrepreneurship workshop organized by the Social Development Department.</summary>
+        <content>The Social Development Department organized a comprehensive women empowerment workshop at the Ogunbode LGA Council Hall. Over 300 women from various wards participated in sessions covering financial literacy, business management, and access to microfinance. The workshop was facilitated by experts from the Bank of Industry and the Lagos State Women Empowerment Programme.</content>
+        <date>2026-06-28</date>
+        <author>Social Development Unit</author>
+        <category>Community</category>
+        <image>images/community-event.jpg</image>
+    </news-item>
+</news-feed>

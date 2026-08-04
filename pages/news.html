@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Updates | Ogunbode LGA</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header>
+        <div class="header-top">
+            <span>&#128222; +234 (0) 812 345 6789</span>
+            <div>
+                <a href="mailto:info@ogunbodelga.gov.ng">info@ogunbodelga.gov.ng</a> |
+                <span class="current-date"></span>
+            </div>
+        </div>
+        <div class="navbar">
+            <div class="logo">
+                <div class="logo-icon">OL</div>
+                <div class="logo-text">
+                    <h1>Ogunbode LGA</h1>
+                    <p>Lagos State, Nigeria</p>
+                </div>
+            </div>
+            <nav>
+                <button class="mobile-menu-btn" aria-label="Toggle menu">&#9776;</button>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="news.html" class="active">News</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== PAGE BANNER ========== -->
+    <div class="page-banner">
+        <h2>News &amp; Updates</h2>
+        <p>Stay informed with the latest developments in Ogunbode LGA</p>
+    </div>
+
+    <!-- ========== NEWS CONTENT ========== -->
+    <section class="news-section">
+        <div class="news-container">
+            <!-- Category Filter Buttons -->
+            <div class="news-filter">
+                <button class="filter-btn active" data-category="all">All News</button>
+                <button class="filter-btn" data-category="health">Health</button>
+                <button class="filter-btn" data-category="education">Education</button>
+                <button class="filter-btn" data-category="infrastructure">Infrastructure</button>
+                <button class="filter-btn" data-category="youth">Youth</button>
+                <button class="filter-btn" data-category="government">Government</button>
+                <button class="filter-btn" data-category="community">Community</button>
+            </div>
+
+            <!-- Dynamically loaded news items -->
+            <div id="all-news-list">
+                <div class="news-loading">
+                    <div class="spinner"></div>
+                    <p>Loading all news articles...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NEWS SUBSCRIPTION ========== -->
+    <section class="welcome-section" style="background: var(--bg-light);">
+        <div class="section-container" style="grid-template-columns: 1fr;">
+            <div class="welcome-content" style="text-align: center; max-width: 600px; margin: 0 auto;">
+                <h2 style="font-size: 1.8rem;">Stay Updated</h2>
+                <p>Subscribe to receive the latest news and updates from Ogunbode LGA directly to your inbox.</p>
+                <form style="display: flex; gap: 10px; margin-top: 20px; justify-content: center; flex-wrap: wrap;" onsubmit="event.preventDefault(); showNotification('Thank you for subscribing!', 'success'); this.reset();">
+                    <input type="email" placeholder="Enter your email address" required style="padding: 13px 22px; border: 2px solid #e8e8e8; border-radius: 30px; width: 320px; font-size: 0.95rem; font-family: inherit; transition: var(--transition);">
+                    <button type="submit" class="btn btn-green">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Ogunbode LGA</h4>
+                <p>Ogunbode Local Government Area is one of the 20 local government areas in Lagos State, Nigeria. We are committed to providing quality services and promoting the development of our community.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Information</h4>
+                <p>&#128205; Ogunbode LGA Secretariat<br>15, Community Road, Ogunbode<br>Lagos State, Nigeria</p>
+                <p>&#128222; +234 (0) 812 345 6789</p>
+                <p>&#128231; info@ogunbodelga.gov.ng</p>
+            </div>
+            <div class="footer-col">
+                <h4>Office Hours</h4>
+                <table class="office-hours">
+                    <tr><th>Day</th><th>Hours</th></tr>
+                    <tr><td>Monday</td><td>8:00 AM - 4:00 PM</td></tr>
+                    <tr><td>Tuesday</td><td>8:00 AM - 4:00 PM</td></tr>
+                    <tr><td>Wednesday</td><td>8:00 AM - 4:00 PM</td></tr>
+                    <tr><td>Thursday</td><td>8:00 AM - 4:00 PM</td></tr>
+                    <tr><td>Friday</td><td>8:00 AM - 4:00 PM</td></tr>
+                    <tr><td>Saturday</td><td>9:00 AM - 1:00 PM</td></tr>
+                    <tr><td>Sunday</td><td>Closed</td></tr>
+                </table>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ogunbode Local Government Area. All Rights Reserved.</p>
+            <p>Designed &amp; Developed by the LGA ICT Department</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" title="Back to top">&#8593;</button>
+
+    <script src="../js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            loadAllNews();
+        });
+    </script>
+</body>
+</html>

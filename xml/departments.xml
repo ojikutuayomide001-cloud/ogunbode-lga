@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+    LGA Departments Data
+    Ogunbode Local Government Area, Lagos State, Nigeria
+-->
+<departments>
+    <department>
+        <id>1</id>
+        <name>Health Department</name>
+        <description>Responsible for primary healthcare services, immunization programmes, maternal and child health, disease prevention, and management of all community health centres within the LGA.</description>
+        <head>Hon. Dr. Folake Adeyemi</head>
+        <phone>+234 803 456 7890</phone>
+        <email>health@ogunbodelga.gov.ng</email>
+        <icon>🏥</icon>
+    </department>
+    <department>
+        <id>2</id>
+        <name>Education Department</name>
+        <description>Oversees all primary schools, adult education programmes, teacher training initiatives, school infrastructure development, and the provision of educational materials across the LGA.</description>
+        <head>Hon. Mrs. Ngozi Okonkwo</head>
+        <phone>+234 805 678 9012</phone>
+        <email>education@ogunbodelga.gov.ng</email>
+        <icon>📚</icon>
+    </department>
+    <department>
+        <id>3</id>
+        <name>Environment &amp; Sanitation</name>
+        <description>Manages waste disposal, drainage maintenance, environmental health inspections, public toilet facilities, and the implementation of the Lagos State sanitation laws within the LGA.</description>
+        <head>Hon. Mr. Emeka Nwosu</head>
+        <phone>+234 807 890 1234</phone>
+        <email>environment@ogunbodelga.gov.ng</email>
+        <icon>🌿</icon>
+    </department>
+    <department>
+        <id>4</id>
+        <name>Social Development</name>
+        <description>Coordinates poverty alleviation programmes, women and youth empowerment initiatives, social welfare services, community development projects, and the distribution of relief materials.</description>
+        <head>Hon. Mrs. Aisha Ibrahim</head>
+        <phone>+234 809 012 3456</phone>
+        <email>social@ogunbodelga.gov.ng</email>
+        <icon>🤝</icon>
+    </department>
+    <department>
+        <id>5</id>
+        <name>Agriculture &amp; Natural Resources</name>
+        <description>Supports local farmers with modern farming techniques, provides agricultural inputs, manages fish farming projects, and coordinates the distribution of fertilizers and improved seedlings.</description>
+        <head>Hon. Mr. Tunde Bakare</head>
+        <phone>+234 810 234 5678</phone>
+        <email>agriculture@ogunbodelga.gov.ng</email>
+        <icon>🌾</icon>
+    </department>
+    <department>
+        <id>6</id>
+        <name>Works &amp; Infrastructure</name>
+        <description>Plans, constructs, and maintains roads, bridges, public buildings, street lighting, and all infrastructure projects within the local government area.</description>
+        <head>Hon. Engr. Chidi Okafor</head>
+        <phone>+234 812 345 6789</phone>
+        <email>works@ogunbodelga.gov.ng</email>
+        <icon>🏗️</icon>
+    </department>
+    <department>
+        <id>7</id>
+        <name>Finance &amp; Accounts</name>
+        <description>Manages the LGA's financial resources, budget preparation, revenue collection, payroll administration, financial reporting, and ensures compliance with financial regulations.</description>
+        <head>Hon. Mr. Sola Adebayo</head>
+        <phone>+234 813 456 7890</phone>
+        <email>finance@ogunbodelga.gov.ng</email>
+        <icon>💰</icon>
+    </department>
+    <department>
+        <id>8</id>
+        <name>Personnel Management</name>
+        <description>Handles recruitment, staff training, performance evaluation, welfare, and human resource management for all LGA employees and appointed officials.</description>
+        <head>Hon. Mrs. Bisi Oladipo</head>
+        <phone>+234 814 567 8901</phone>
+        <email>personnel@ogunbodelga.gov.ng</email>
+        <icon>👥</icon>
+    </department>
+    <department>
+        <id>9</id>
+        <name>Legal Affairs</name>
+        <description>Provides legal counsel to the council, handles litigation matters, prepares bye-laws, ensures regulatory compliance, and manages land dispute resolution.</description>
+        <head>Hon. Barrister Kemi Afolabi</head>
+        <phone>+234 815 678 9012</phone>
+        <email>legal@ogunbodelga.gov.ng</email>
+        <icon>⚖️</icon>
+    </department>
+    <department>
+        <id>10</id>
+        <name>Information &amp; Communication</name>
+        <description>Manages public relations, media communications, the LGA website, social media presence, and ensures transparency in government operations through effective communication.</description>
+        <head>Hon. Mr. Adebola Fashola</head>
+        <phone>+234 816 789 0123</phone>
+        <email>info@ogunbodelga.gov.ng</email>
+        <icon>📢</icon>
+    </department>
+    <department>
+        <id>11</id>
+        <name>Security &amp; Community Services</name>
+        <description>Coordinates local vigilante groups, manages neighbourhood safety, liaises with the Nigeria Police Force, and oversees community policing initiatives within the LGA.</description>
+        <head>Hon. Cpt. (Rtd.) James Obi</head>
+        <phone>+234 817 890 1234</phone>
+        <email>security@ogunbodelga.gov.ng</email>
+        <icon>🛡️</icon>
+    </department>
+    <department>
+        <id>12</id>
+        <name>Trade, Commerce &amp; Industry</name>
+        <description>Promotes local businesses, manages market facilities, issues trading permits, supports small and medium enterprises, and coordinates youth apprenticeship programmes.</description>
+        <head>Hon. Mrs. Funke Adeleke</head>
+        <phone>+234 818 901 2345</phone>
+        <email>trade@ogunbodelga.gov.ng</email>
+        <icon>🏪</icon>
+    </department>
+</departments>

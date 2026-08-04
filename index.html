@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ogunbode Local Government Area - Official Website. Access government services, department information, news, and contact details.">
+    <meta name="keywords" content="Ogunbode, LGA, Local Government, Lagos, Nigeria, Government Services">
+    <meta name="author" content="Ogunbode LGA ICT Department">
+    <title>Ogunbode LGA | Local Government Services Directory</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon.png" type="image/png">
+</head>
+<body>
+
+    <!-- ========== HEADER & NAVIGATION ========== -->
+    <header>
+        <div class="header-top">
+            <span>&#128222; +234 (0) 812 345 6789</span>
+            <div>
+                <a href="mailto:info@ogunbodelga.gov.ng">info@ogunbodelga.gov.ng</a> |
+                <span class="current-date"></span>
+            </div>
+        </div>
+        <div class="navbar">
+            <div class="logo">
+                <div class="logo-icon">OL</div>
+                <div class="logo-text">
+                    <h1>Ogunbode LGA</h1>
+                    <p>Lagos State, Nigeria</p>
+                </div>
+            </div>
+            <nav>
+                <button class="mobile-menu-btn" aria-label="Toggle menu">&#9776;</button>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="pages/departments.html">Departments</a></li>
+                    <li><a href="pages/news.html">News</a></li>
+                    <li><a href="pages/services.html">Services</a></li>
+                    <li><a href="pages/about.html">About</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero">
+        <h2>Welcome to Ogunbode LGA</h2>
+        <p>Serving our community with dedication, transparency, and excellence. Access government services, stay informed, and connect with your local government.</p>
+        <div class="hero-buttons">
+            <a href="pages/services.html" class="btn btn-primary">Explore Services</a>
+            <a href="pages/departments.html" class="btn btn-outline">Our Departments</a>
+            <a href="pages/contact.html" class="btn btn-outline">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- ========== STATISTICS BANNER ========== -->
+    <section class="stats-banner">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h3>12</h3>
+                <p>Government Departments</p>
+            </div>
+            <div class="stat-item">
+                <h3>150K+</h3>
+                <p>Population Served</p>
+            </div>
+            <div class="stat-item">
+                <h3>12</h3>
+                <p>Administrative Wards</p>
+            </div>
+            <div class="stat-item">
+                <h3>45</h3>
+                <p>Public Primary Schools</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WELCOME ADDRESS / MULTIMEDIA SECTION ========== -->
+    <section class="welcome-section">
+        <div class="section-container">
+            <div class="welcome-image">
+                <img src="images/chairman.jpg" alt="Hon. Dr. Babatunde Adeyemi - Executive Chairman, Ogunbode LGA">
+            </div>
+            <div class="welcome-content">
+                <h2>Welcome Address</h2>
+                <h3>Hon. Dr. Babatunde Adeyemi &mdash; Executive Chairman</h3>
+                <p>
+                    On behalf of the entire Executive Council and staff of Ogunbode Local Government Area, 
+                    I warmly welcome you to our official digital platform. This website has been developed 
+                    to bring government services closer to you &mdash; the people of Ogunbode.
+                </p>
+                <p>
+                    Our administration is committed to transparency, efficient service delivery, and the 
+                    overall development of our community. Through this platform, you can access information 
+                    about our departments, stay updated with the latest news, and reach out to us with your 
+                    concerns and suggestions.
+                </p>
+                <p>
+                    We believe that good governance begins with open communication. Together, we will 
+                    continue to build a better Ogunbode for generations to come.
+                </p>
+                <div class="audio-player">
+                    <h4>&#127908; Listen to the Chairman&rsquo;s Welcome Speech</h4>
+                    <audio controls preload="none">
+                        <source src="audio/welcome-speech.mp3" type="audio/mpeg">
+                        <p>Your browser does not support the audio element. 
+                           <a href="audio/welcome-speech.mp3">Download the speech</a> instead.</p>
+                    </audio>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== VIDEO SECTION ========== -->
+    <section class="video-section">
+        <div class="section-heading" style="padding-top: 0; padding-bottom: 30px; background: transparent;">
+            <h2 style="color: var(--text-dark);">Lagos at a Glance</h2>
+            <p>Watch a brief overview of development activities across Lagos State local governments</p>
+            <div class="divider"></div>
+        </div>
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/h2iFSTe9FCE" 
+                    title="Lagos State Local Government Development Overview" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen
+                    loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- ========== DEPARTMENTS PREVIEW ========== -->
+    <div class="section-heading">
+        <h2>Our Departments</h2>
+        <p>Explore the various departments that drive service delivery in Ogunbode LGA</p>
+        <div class="divider"></div>
+    </div>
+    <section class="departments-section">
+        <div class="departments-grid" id="departments-grid">
+            <div class="news-loading">
+                <div class="spinner"></div>
+                <p>Loading departments...</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 35px;">
+            <a href="pages/departments.html" class="btn btn-green">View All Departments &rarr;</a>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <div class="section-heading" style="background: var(--bg-light);">
+        <h2>Photo Gallery</h2>
+        <p>Highlights from our community events, projects, and initiatives</p>
+        <div class="divider"></div>
+    </div>
+    <section class="gallery-section" style="background: var(--bg-light);">
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="images/community-event.jpg" alt="Community Development Event" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Community Development Day</h4>
+                    <p>Ward 3 residents celebrating community projects</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/healthcare.jpg" alt="Healthcare Services" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Healthcare Services</h4>
+                    <p>Primary care at our community health centre</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/education.jpg" alt="Education Programme" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Back-to-School Programme</h4>
+                    <p>Distribution of learning materials to pupils</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/infrastructure.jpg" alt="Infrastructure Development" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Road Rehabilitation</h4>
+                    <p>Connecting rural communities with better roads</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/youth-empowerment.jpg" alt="Youth Empowerment" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Youth Empowerment</h4>
+                    <p>Vocational skills training for young people</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/gallery2.jpg" alt="Road Construction Project" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Infrastructure Projects</h4>
+                    <p>New road construction in Ogunbode district</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== LATEST NEWS ========== -->
+    <div class="section-heading">
+        <h2>Latest News &amp; Updates</h2>
+        <p>Stay informed about developments and activities within Ogunbode LGA</p>
+        <div class="divider"></div>
+    </div>
+    <section class="news-section">
+        <div class="news-container" id="latest-news">
+            <div class="news-loading">
+                <div class="spinner"></div>
+                <p>Loading latest news...</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 35px;">
+            <a href="pages/news.html" class="btn btn-green">View All News &rarr;</a>
+        </div>
+    </section>
+
+    <!-- ========== QUICK SERVICES ========== -->
+    <div class="section-heading" style="background: var(--bg-light);">
+        <h2>Quick Services</h2>
+        <p>Access essential government services quickly and easily</p>
+        <div class="divider"></div>
+    </div>
+    <section class="departments-section" style="background: var(--bg-light);">
+        <div class="departments-grid">
+            <div class="department-card">
+                <div class="icon">&#128203;</div>
+                <h3>Certificate of Origin</h3>
+                <p>Apply for a Certificate of Origin at the General Administration Department. Required documents and processing time information available.</p>
+                <a href="pages/services.html" class="contact-link">Learn More &rarr;</a>
+            </div>
+            <div class="department-card">
+                <div class="icon">&#127968;</div>
+                <h3>Building Permit</h3>
+                <p>Submit your building plans and apply for construction permits through the Works &amp; Infrastructure Department.</p>
+                <a href="pages/services.html" class="contact-link">Learn More &rarr;</a>
+            </div>
+            <div class="department-card">
+                <div class="icon">&#128221;</div>
+                <h3>Business Registration</h3>
+                <p>Register your business, obtain trading permits, and access support for small and medium enterprises.</p>
+                <a href="pages/services.html" class="contact-link">Learn More &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Ogunbode LGA</h4>
+                <p>Ogunbode Local Government Area is one of the 20 local government areas in Lagos State, Nigeria. We are committed to providing quality services and promoting the development of our community.</p>
+                <p style="margin-top: 15px;"><strong>Office Hours:</strong><br>
+                Monday &ndash; Friday: 8:00 AM &ndash; 4:00 PM<br>
+                Saturday: 9:00 AM &ndash; 1:00 PM</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pages/departments.html">Departments</a></li>
+                    <li><a href="pages/news.html">News</a></li>
+                    <li><a href="pages/services.html">Services</a></li>
+                    <li><a href="pages/about.html">About Us</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Key Departments</h4>
+                <ul>
+                    <li><a href="pages/departments.html">Health</a></li>
+                    <li><a href="pages/departments.html">Education</a></li>
+                    <li><a href="pages/departments.html">Environment</a></li>
+                    <li><a href="pages/departments.html">Works &amp; Infra</a></li>
+                    <li><a href="pages/departments.html">Social Dev.</a></li>
+                    <li><a href="pages/departments.html">Agriculture</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Information</h4>
+                <p>&#128205; Ogunbode LGA Secretariat<br>15, Community Road, Ogunbode<br>Lagos State, Nigeria</p>
+                <p>&#128222; +234 (0) 812 345 6789</p>
+                <p>&#128231; info@ogunbodelga.gov.ng</p>
+                <p>&#127760; www.ogunbodelga.gov.ng</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ogunbode Local Government Area. All Rights Reserved.</p>
+            <p>Designed &amp; Developed by the LGA ICT Department</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" title="Back to top">&#8593;</button>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script src="js/main.js"></script>
+    <script>
+        // Set XML base path for homepage (root level)
+        window.xmlBasePath = 'xml/';
+
+        // Load departments preview (first 6) and news (first 4) on homepage
+        document.addEventListener('DOMContentLoaded', function() {
+            loadDepartmentsPreview();
+            loadNews('latest-news', 4);
+        });
+
+        function loadDepartmentsPreview() {
+            var container = document.getElementById('departments-grid');
+            if (!container) return;
+            fetch(xmlPath + 'departments.xml')
+                .then(function(response) { return response.text(); })
+                .then(function(data) {
+                    var parser = new DOMParser();
+                    var xmlDoc = parser.parseFromString(data, 'text/xml');
+                    var departments = xmlDoc.querySelectorAll('department');
+                    var html = '';
+                    for (var i = 0; i < 6 && i < departments.length; i++) {
+                        var dept = departments[i];
+                        html += '<div class="department-card">' +
+                            '<div class="icon">' + dept.querySelector('icon').textContent + '</div>' +
+                            '<h3>' + dept.querySelector('name').textContent + '</h3>' +
+                            '<p>' + dept.querySelector('description').textContent.substring(0, 130) + '...</p>' +
+                            '<div class="head-name">Head: ' + dept.querySelector('head').textContent + '</div>' +
+                            '</div>';
+                    }
+                    container.innerHTML = html;
+                    initScrollEffects();
+                })
+                .catch(function(err) {
+                    container.innerHTML = '<p style="text-align:center; color:#e74c3c;">Error loading departments.</p>';
+                });
+        }
+    </script>
+</body>
+</html>
